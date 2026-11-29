@@ -1,0 +1,9 @@
+.venv/
+qwen/Qwen2.5-1.5B-Instruct/
+qwen/Qwen2.5-7B-Instruct/
+qwen/pdfs/
+.cache/
+.env
+.claude/
+.vscode/
+__pycache__/
