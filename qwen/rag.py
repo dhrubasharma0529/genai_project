@@ -15,6 +15,15 @@ def chunk_pages(doc_name):
     return [{"pages": [i], "text": page.get_text()} for i, page in enumerate(pymupdf.open(here / "pdfs" / f"{doc_name}.pdf"))]
 
 
+def chunk_tokens(doc_name, size=512, overlap=64):
+    ids, pages = [], []
+    for i, page in enumerate(pymupdf.open(here / "pdfs" / f"{doc_name}.pdf")):
+        page_ids = llm.tokenizer(page.get_text(), add_special_tokens=False)["input_ids"]
+        ids += page_ids
+        pages += [i] * len(page_ids)
+    return [{"pages": sorted(set(pages[s:s + size])), "text": llm.tokenizer.decode(ids[s:s + size])} for s in range(0, len(ids) - overlap, size - overlap)]
+
+
 def tfidf(chunks, question):
     vectorizer = TfidfVectorizer()
     matrix = vectorizer.fit_transform([c["text"] for c in chunks])
@@ -22,7 +31,7 @@ def tfidf(chunks, question):
     return sorted(range(len(chunks)), key=lambda i: -scores[i])
 
 
-CHUNKERS = {"page": chunk_pages}
+CHUNKERS = {"page": chunk_pages, "token512": chunk_tokens}
 RETRIEVERS = {"tfidf": tfidf}
 
 chunker, retriever, temperature, seed = sys.argv[1], sys.argv[2], float(sys.argv[3]), int(sys.argv[4])
