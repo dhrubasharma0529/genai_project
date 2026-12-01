@@ -1,8 +1,8 @@
 .venv/
-qwen/Qwen2.5-1.5B-Instruct/
-qwen/Qwen2.5-7B-Instruct/
-qwen/pdfs/
-qwen/bge-m3/
+code/Qwen2.5-1.5B-Instruct/
+code/Qwen2.5-7B-Instruct/
+code/bge-m3/
+qwen/
 .cache/
 .env
 .claude/

@@ -1,0 +1,21 @@
+Data
+
+FinanceBench open sample (data/original/financebench_merged.jsonl, financebench_README.md)
+  Source: PatronusAI, https://huggingface.co/datasets/PatronusAI/financebench
+  Paper: Islam et al., "FinanceBench: A New Benchmark for Financial Question Answering", 2023, arXiv:2311.11944
+  Licence: CC BY-NC 4.0
+
+Company filings (data/original/pdfs/)
+  Source: FinanceBench PDFs, https://github.com/patronus-ai/financebench/tree/main/pdfs
+  Mirror used by the notebook: https://github.com/AI-App/Patronus-AI.FinanceBench
+  Public SEC filings and company reports, redistributed as part of FinanceBench.
+
+Processed data (data/processed/)
+  questions_20.jsonl: 20 questions taken from financebench_merged.jsonl, unchanged.
+  results_*.jsonl, *_scores.csv, grading*.csv, *.png: produced by this project with the code in code/.
+
+Models (downloaded by the notebook, not included)
+
+Qwen2.5-1.5B-Instruct  https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct  Apache 2.0
+Qwen2.5-7B-Instruct    https://huggingface.co/Qwen/Qwen2.5-7B-Instruct    Apache 2.0
+BAAI/bge-m3            https://huggingface.co/BAAI/bge-m3                 MIT
