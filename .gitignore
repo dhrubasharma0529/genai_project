@@ -2,6 +2,7 @@
 qwen/Qwen2.5-1.5B-Instruct/
 qwen/Qwen2.5-7B-Instruct/
 qwen/pdfs/
+qwen/bge-m3/
 .cache/
 .env
 .claude/
