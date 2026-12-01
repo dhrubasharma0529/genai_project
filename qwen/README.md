@@ -36,7 +36,7 @@ Each line runs for both models, giving 24 result files.
 
 ## 1. Re-generate the answers on Kaggle (GPU)
 
-1. On Kaggle, create a new notebook and choose **File → Import Notebook**, then select `kaggle_reproduce.ipynb`.
+1. On Kaggle, create a new notebook and choose **File → Import Notebook**, then select `kaggle.ipynb`.
 2. **Optional:** add this folder as input, via **Add Input → Upload → Dataset**, uploading the `qwen` folder. Without it, the notebook clones `https://github.com/dhrubasharma0529/genai_project`.
 3. In the settings panel, set **Accelerator: GPU T4 x2** and **Internet: On**.
 4. Leave the first cell as `MODEL = 'qwen2.5-1.5b'` and click **Save Version → Save & Run All (Commit)**.
