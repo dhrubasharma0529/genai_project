@@ -25,6 +25,7 @@ with open(here / "eval" / f"results_gold_{MODEL}_t{temperature}_s{seed}.jsonl", 
             "prompt_tokens": prompt_len(context, row["question"]),
             "context_pages": sorted(pages),
             "evidence_pages": sorted(pages),
+            "evidence_ranks": list(range(1, len(pages) + 1)),
         }, ensure_ascii=False) + "\n")
         out.flush()
         print(f"{i}/{len(rows)} {row['financebench_id']} pages {sorted(pages)}")
