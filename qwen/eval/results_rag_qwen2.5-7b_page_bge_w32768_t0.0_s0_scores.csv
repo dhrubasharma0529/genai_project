@@ -1,0 +1,21 @@
+financebench_id,question_type,precision,recall,f1,number_match,answer_line,evidence_recall,evidence_ranks
+financebench_id_03282,metrics-generated,0.0,0.0,0.0,False,True,1.0,[1]
+financebench_id_10420,metrics-generated,0.0,0.0,0.0,False,True,1.0,"[16, 6]"
+financebench_id_04672,metrics-generated,0.0,0.0,0.0,False,True,1.0,[6]
+financebench_id_04660,metrics-generated,1.0,1.0,1.0,True,True,1.0,[2]
+financebench_id_02608,metrics-generated,0.0,0.0,0.0,False,True,1.0,[2]
+financebench_id_04254,metrics-generated,0.0,0.0,0.0,False,True,1.0,"[2, 1]"
+financebench_id_06655,metrics-generated,0.0,0.0,0.0,False,True,1.0,"[5, 1]"
+financebench_id_00216,domain-relevant,0.219,0.389,0.28,,True,0.0,[39]
+financebench_id_00540,domain-relevant,0.019,0.222,0.034,,False,0.5,"[35, 4]"
+financebench_id_00735,domain-relevant,0.06,0.778,0.112,,False,0.0,[147]
+financebench_id_00956,domain-relevant,0.083,0.65,0.147,,False,1.0,[16]
+financebench_id_01319,domain-relevant,0.067,1.0,0.125,,False,1.0,[3]
+financebench_id_00206,domain-relevant,0.149,0.636,0.241,,True,1.0,[1]
+financebench_id_00678,domain-relevant,0.115,0.615,0.194,,False,1.0,[18]
+financebench_id_00591,novel-generated,0.069,0.545,0.122,,False,1.0,[10]
+financebench_id_01858,novel-generated,0.171,0.545,0.261,,False,1.0,[3]
+financebench_id_01928,novel-generated,0.0,0.0,0.0,,True,1.0,[4]
+financebench_id_01902,novel-generated,0.333,0.438,0.378,,True,1.0,[3]
+financebench_id_00464,novel-generated,0.11,0.842,0.194,,False,1.0,[44]
+financebench_id_00407,novel-generated,0.179,0.385,0.244,,False,1.0,[1]

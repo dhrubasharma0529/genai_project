@@ -47,18 +47,16 @@ Each session takes several hours, and the 7B session is the longest. Kaggle stop
 
 ## 2. Rebuild the scores, tables and charts (any computer, CPU)
 
-Put the downloaded result files into `eval/`, replacing the saved ones, then run from this folder:
+Put the downloaded result files into `eval/`, replacing the saved ones, then run from this folder. To draw the charts from the saved answers, skip the download and run the same commands.
 
 ```
 pip install matplotlib==3.11.2
 cd eval
 for f in results_*.jsonl; do python score.py "$f"; done
-python compare.py *_scores.csv
 python plot_compare.py closed_book
 python plot_compare.py rag_tfidf
 for s in page_bge small2big_tfidf small2big_bge section_tfidf section_bge; do python plot_setup.py $s; done
 python plot_overview.py
-python grade_results.py
 python plot_grades.py
 ```
 
@@ -72,11 +70,9 @@ foreach ($s in 'page_bge','small2big_tfidf','small2big_bge','section_tfidf','sec
 | Output | Script | Used for |
 |---|---|---|
 | `*_scores.csv` | `score.py` | Token precision, recall and F1, number match, missing `Answer:` line, evidence recall per question |
-| Comparison table (printed) | `compare.py` | Results tables in the reports |
 | `closed_book_1.5b_vs_7b.png`, `rag_tfidf_1.5b_vs_7b.png` | `plot_compare.py` | F1 and number match across temperatures |
 | `<setup>_1.5b_vs_7b.png` | `plot_setup.py` | F1 by question type and number match, per RAG setup |
 | `overview_1.5b_vs_7b.png` | `plot_overview.py` | Evidence in context, F1 and number match for all methods |
-| `grading_results.csv` (and printed table) | `grade_results.py` | Manual-grade accuracy per method and model, split by evidence in or out of context |
 | `grades_*.png` | `plot_grades.py` | Manual-grade charts |
 
 ## Manual grades
@@ -87,10 +83,8 @@ All 320 answers (8 methods × 2 models × 20 questions, at T = 0) were graded by
 |---|---|
 | `grading.csv` | The blind sheet: question, gold answer, model answer, suggested grade and note, and the final `grade` |
 | `grading_key.csv` | Maps each row `id` to its question, model, method and whether the evidence was in context |
-| `grading_suggestions.csv` | The suggested grades, keyed by question, model and method |
-| `grading_results.csv` | Accuracy computed from `grading.csv` |
 
-The grades belong to the saved answers in `eval/`. If a re-generated answer differs from the saved one, its grade has to be checked again. `make_grading.py` rebuilds the sheet from the current result files and keeps any grade already entered for the same question, model and method.
+The grades belong to the saved answers in `eval/`. If a re-generated answer differs from the saved one, its grade has to be checked again.
 
 ## Reproducibility notes
 
