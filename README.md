@@ -15,12 +15,15 @@ code/
   gold.py                answers from the gold evidence pages only (upper bound)
   download_model.py      downloads a model from Hugging Face into code/
   score.py               scores one result file: token F1, number match, Answer: line, evidence recall
+  make_grading.py        builds the blind manual-grading sheet from the T = 0 answers
+  grade_results.py       totals the manual grades per method and model
   compare.py             prints a results table from score files
   plot_compare.py        chart: closed-book or page + TF-IDF across temperatures
   plot_setup.py          chart: one RAG setup, F1 by question type and number match
   plot_overview.py       chart: all methods, evidence in context, F1, number match
   plot_grades.py         charts: manual grades per method and by question type
   plot_gain.py           chart: manual-grade gain of each method over closed-book
+  plot_errors.py         chart: RAG answers split into correct, partly correct and the two kinds of failure
 data/
   original/
     financebench_merged.jsonl   the 150-question FinanceBench open sample
@@ -32,6 +35,8 @@ data/
     results_*_scores.csv        scores of each run
     grading.csv                 blind manual-grading sheet with the final grades
     grading_key.csv             maps each grading row to its question, model and method
+    grading_suggestions.csv     suggested grade and note for each answer, shown in the sheet
+    grading_results.csv         manual-grade totals per method and model
     *.png                       the charts
   source_and_licence.txt
 ```
@@ -79,6 +84,8 @@ Each line runs for both models, giving 24 result files.
 5. When it finishes, change the first cell to `MODEL = 'qwen2.5-7b'` and run it again as a new version.
 6. From each version, open **Output** and download all files. Each model gives 12 `results_*.jsonl` files and 12 `*_scores.csv` files.
 
+**Outside Kaggle** (Colab, or a local Jupyter with an NVIDIA GPU): open `code/project.ipynb` from the unzipped folder, or start Jupyter in the project folder, and run all cells. The notebook finds `code/` and runs in place, and results are written to `data/processed/`. If it is started anywhere else, it clones the GitHub repo into a temporary folder first. The 7B model needs about 16 GB of GPU memory.
+
 Each session takes several hours, and the 7B session is the longest. Kaggle stops a session after 12 hours. To split a session, delete entries from the `RUNS` list in the first cell and run the rest in another version.
 
 ## 2. Rebuild the scores and charts (any computer, CPU)
@@ -95,6 +102,7 @@ for s in page_bge small2big_tfidf small2big_bge section_tfidf section_bge; do py
 python plot_overview.py
 python plot_grades.py
 python plot_gain.py
+python plot_errors.py
 ```
 
 On Windows PowerShell, replace the two `for` loops with:
@@ -115,6 +123,7 @@ All outputs are written to `data/processed/`.
 | `overview_1.5b_vs_7b.png` | `plot_overview.py` | Evidence in context, F1 and number match for all methods |
 | `grades_*.png` | `plot_grades.py` | Manual-grade charts |
 | `gain_1.5b_vs_7b.png` | `plot_gain.py` | Manual-grade gain of each method over closed-book |
+| `error_patterns.png` | `plot_errors.py` | RAG answers by outcome: correct, partly correct, wrong with or without the evidence in context |
 
 ## Manual grades
 
@@ -124,6 +133,16 @@ All 320 answers (8 methods × 2 models × 20 questions, at T = 0) were graded by
 |---|---|
 | `data/processed/grading.csv` | The blind sheet: question, gold answer, model answer, suggested grade and note, and the final `grade` |
 | `data/processed/grading_key.csv` | Maps each row `id` to its question, model, method and whether the evidence was in context |
+
+| `data/processed/grading_suggestions.csv` | A suggested grade and note for each answer, copied into the sheet as `suggested_grade` and `suggested_note` |
+| `data/processed/grading_results.csv` | Grade totals per method and model, overall and split by evidence in context |
+
+`make_grading.py` builds the sheet: it shuffles the 320 answers with a fixed seed, hides model and method, adds the suggestions, and keeps any grades already entered. `grade_results.py` totals the final grades. From the `code/` folder:
+
+```
+python make_grading.py
+python grade_results.py
+```
 
 The grades belong to the saved answers. If a re-generated answer differs from the saved one, its grade has to be checked again.
 

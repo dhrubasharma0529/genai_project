@@ -1,0 +1,321 @@
+financebench_id,model,method,grade,note
+financebench_id_03282,1.5b,closed_book,0,wrong
+financebench_id_03282,7b,closed_book,0,wrong
+financebench_id_03282,1.5b,page_tfidf,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,7b,page_tfidf,1,"5,466,312 in thousands = $5,466M"
+financebench_id_03282,1.5b,page_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,7b,page_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,1.5b,small2big_tfidf,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,7b,small2big_tfidf,1,
+financebench_id_03282,1.5b,small2big_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,7b,small2big_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,1.5b,section_tfidf,0,wrong total
+financebench_id_03282,7b,section_tfidf,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,1.5b,section_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_03282,7b,section_bge,0.5,"right digits, wrong unit (thousands called millions)"
+financebench_id_10420,1.5b,closed_book,0,wrong
+financebench_id_10420,7b,closed_book,0,wrong sign
+financebench_id_10420,1.5b,page_tfidf,0,wrong
+financebench_id_10420,7b,page_tfidf,0.5,"right sign, -1.42% rounds to -0.01"
+financebench_id_10420,1.5b,page_bge,0,wrong
+financebench_id_10420,7b,page_bge,0,wrong sign
+financebench_id_10420,1.5b,small2big_tfidf,0,wrong
+financebench_id_10420,7b,small2big_tfidf,1,"-1.53% = -0.0153, rounds to -0.02"
+financebench_id_10420,1.5b,small2big_bge,0,wrong
+financebench_id_10420,7b,small2big_bge,0,wrong
+financebench_id_10420,1.5b,section_tfidf,0,wrong
+financebench_id_10420,7b,section_tfidf,0,wrong
+financebench_id_10420,1.5b,section_bge,0,wrong
+financebench_id_10420,7b,section_bge,1,"-1.53% = -0.0153, rounds to -0.02"
+financebench_id_04672,1.5b,closed_book,0,wrong
+financebench_id_04672,7b,closed_book,0,no answer / says it cannot determine
+financebench_id_04672,1.5b,page_tfidf,1,
+financebench_id_04672,7b,page_tfidf,1,
+financebench_id_04672,1.5b,page_bge,0.5,"8,738 is right but in millions, not billions"
+financebench_id_04672,7b,page_bge,0,wrong
+financebench_id_04672,1.5b,small2big_tfidf,1,
+financebench_id_04672,7b,small2big_tfidf,1,
+financebench_id_04672,1.5b,small2big_bge,1,"$8,738M = $8.7B"
+financebench_id_04672,7b,small2big_bge,0,wrong
+financebench_id_04672,1.5b,section_tfidf,0,wrong
+financebench_id_04672,7b,section_tfidf,0,wrong
+financebench_id_04672,1.5b,section_bge,1,
+financebench_id_04672,7b,section_bge,1,
+financebench_id_04660,1.5b,closed_book,0,wrong
+financebench_id_04660,7b,closed_book,0,wrong
+financebench_id_04660,1.5b,page_tfidf,0,wrong
+financebench_id_04660,7b,page_tfidf,1,
+financebench_id_04660,1.5b,page_bge,0,wrong
+financebench_id_04660,7b,page_bge,1,
+financebench_id_04660,1.5b,small2big_tfidf,1,
+financebench_id_04660,7b,small2big_tfidf,1,"1.72, rounding"
+financebench_id_04660,1.5b,small2big_bge,0,wrong
+financebench_id_04660,7b,small2big_bge,1,
+financebench_id_04660,1.5b,section_tfidf,1,
+financebench_id_04660,7b,section_tfidf,1,
+financebench_id_04660,1.5b,section_bge,0,wrong
+financebench_id_04660,7b,section_bge,1,
+financebench_id_02608,1.5b,closed_book,0,wrong
+financebench_id_02608,7b,closed_book,0.5,"2.7% vs 2.8%, rounding; no context"
+financebench_id_02608,1.5b,page_tfidf,1,
+financebench_id_02608,7b,page_tfidf,0.5,"2.7% vs 2.8%, rounded intermediate margins"
+financebench_id_02608,1.5b,page_bge,0,wrong
+financebench_id_02608,7b,page_bge,0.5,"2.7% vs 2.8%, rounding"
+financebench_id_02608,1.5b,small2big_tfidf,0,wrong
+financebench_id_02608,7b,small2big_tfidf,0.5,"2.7% vs 2.8%, rounding"
+financebench_id_02608,1.5b,small2big_bge,0,wrong
+financebench_id_02608,7b,small2big_bge,0.5,"2.7% vs 2.8%, rounding"
+financebench_id_02608,1.5b,section_tfidf,0,wrong
+financebench_id_02608,7b,section_tfidf,0,wrong
+financebench_id_02608,1.5b,section_bge,0,wrong
+financebench_id_02608,7b,section_bge,0.5,"2.7% vs 2.8%, rounding"
+financebench_id_04254,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_04254,7b,closed_book,0,wrong
+financebench_id_04254,1.5b,page_tfidf,0,wrong
+financebench_id_04254,7b,page_tfidf,1,
+financebench_id_04254,1.5b,page_bge,0,wrong
+financebench_id_04254,7b,page_bge,0,wrong
+financebench_id_04254,1.5b,small2big_tfidf,0,wrong
+financebench_id_04254,7b,small2big_tfidf,0,wrong
+financebench_id_04254,1.5b,small2big_bge,0,wrong
+financebench_id_04254,7b,small2big_bge,0,wrong
+financebench_id_04254,1.5b,section_tfidf,0,wrong
+financebench_id_04254,7b,section_tfidf,1,
+financebench_id_04254,1.5b,section_bge,0,wrong
+financebench_id_04254,7b,section_bge,1,
+financebench_id_06655,1.5b,closed_book,0,wrong
+financebench_id_06655,7b,closed_book,0,wrong
+financebench_id_06655,1.5b,page_tfidf,0,wrong
+financebench_id_06655,7b,page_tfidf,0,wrong
+financebench_id_06655,1.5b,page_bge,0,wrong
+financebench_id_06655,7b,page_bge,0.5,"94.83 vs 93.86, about 1% off"
+financebench_id_06655,1.5b,small2big_tfidf,0,wrong
+financebench_id_06655,7b,small2big_tfidf,0,wrong
+financebench_id_06655,1.5b,small2big_bge,0,wrong
+financebench_id_06655,7b,small2big_bge,0,wrong
+financebench_id_06655,1.5b,section_tfidf,0,wrong
+financebench_id_06655,7b,section_tfidf,0,wrong
+financebench_id_06655,1.5b,section_bge,0,wrong
+financebench_id_06655,7b,section_bge,0,wrong
+financebench_id_00216,1.5b,closed_book,0.5,"right verdict (No), wrong quick ratio 0.85"
+financebench_id_00216,7b,closed_book,0,says Yes
+financebench_id_00216,1.5b,page_tfidf,0,no answer / says it cannot determine
+financebench_id_00216,7b,page_tfidf,0,no answer / says it cannot determine
+financebench_id_00216,1.5b,page_bge,0,no answer / says it cannot determine
+financebench_id_00216,7b,page_bge,0,no answer / says it cannot determine
+financebench_id_00216,1.5b,small2big_tfidf,0,no answer / says it cannot determine
+financebench_id_00216,7b,small2big_tfidf,0,no answer / says it cannot determine
+financebench_id_00216,1.5b,small2big_bge,0,no answer / says it cannot determine
+financebench_id_00216,7b,small2big_bge,0,no answer / says it cannot determine
+financebench_id_00216,1.5b,section_tfidf,0,no answer / says it cannot determine
+financebench_id_00216,7b,section_tfidf,0,says liquidity reasonable
+financebench_id_00216,1.5b,section_bge,0,no answer / says it cannot determine
+financebench_id_00216,7b,section_bge,0,"no quick ratio, no clear verdict"
+financebench_id_00540,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_00540,7b,closed_book,0,wrong
+financebench_id_00540,1.5b,page_tfidf,0,wrong
+financebench_id_00540,7b,page_tfidf,0,says not meaningful; gold 9.5x
+financebench_id_00540,1.5b,page_bge,0,wrong
+financebench_id_00540,7b,page_bge,0,says not meaningful
+financebench_id_00540,1.5b,small2big_tfidf,0,wrong
+financebench_id_00540,7b,small2big_tfidf,0,says not meaningful
+financebench_id_00540,1.5b,small2big_bge,0,no answer / says it cannot determine
+financebench_id_00540,7b,small2big_bge,0,says not meaningful
+financebench_id_00540,1.5b,section_tfidf,0,wrong
+financebench_id_00540,7b,section_tfidf,0,wrong
+financebench_id_00540,1.5b,section_bge,0,wrong
+financebench_id_00540,7b,section_bge,0,says not meaningful
+financebench_id_00735,1.5b,closed_book,1,
+financebench_id_00735,7b,closed_book,1,
+financebench_id_00735,1.5b,page_tfidf,0,lists charges as legal battles
+financebench_id_00735,7b,page_tfidf,1,
+financebench_id_00735,1.5b,page_bge,0,says material legal battles
+financebench_id_00735,7b,page_bge,0.5,"hedged, leans No"
+financebench_id_00735,1.5b,small2big_tfidf,0,says yes (Russia-Ukraine)
+financebench_id_00735,7b,small2big_tfidf,1,
+financebench_id_00735,1.5b,small2big_bge,0,lists transactions
+financebench_id_00735,7b,small2big_bge,0.5,"hedged, leans No"
+financebench_id_00735,1.5b,section_tfidf,0,says yes
+financebench_id_00735,7b,section_tfidf,1,
+financebench_id_00735,1.5b,section_bge,0,calls gains material
+financebench_id_00735,7b,section_bge,1,
+financebench_id_00956,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_00956,7b,closed_book,1,
+financebench_id_00956,1.5b,page_tfidf,1,
+financebench_id_00956,7b,page_tfidf,1,
+financebench_id_00956,1.5b,page_bge,1,
+financebench_id_00956,7b,page_bge,1,
+financebench_id_00956,1.5b,small2big_tfidf,0.5,gives 1.3% but no verdict
+financebench_id_00956,7b,small2big_tfidf,1,
+financebench_id_00956,1.5b,small2big_bge,0,wrong
+financebench_id_00956,7b,small2big_bge,1,
+financebench_id_00956,1.5b,section_tfidf,1,
+financebench_id_00956,7b,section_tfidf,1,
+financebench_id_00956,1.5b,section_bge,1,
+financebench_id_00956,7b,section_bge,1,
+financebench_id_01319,1.5b,closed_book,1,
+financebench_id_01319,7b,closed_book,1,
+financebench_id_01319,1.5b,page_tfidf,1,
+financebench_id_01319,7b,page_tfidf,1,
+financebench_id_01319,1.5b,page_bge,1,
+financebench_id_01319,7b,page_bge,1,
+financebench_id_01319,1.5b,small2big_tfidf,1,
+financebench_id_01319,7b,small2big_tfidf,1,
+financebench_id_01319,1.5b,small2big_bge,1,
+financebench_id_01319,7b,small2big_bge,1,
+financebench_id_01319,1.5b,section_tfidf,1,
+financebench_id_01319,7b,section_tfidf,1,
+financebench_id_01319,1.5b,section_bge,1,
+financebench_id_01319,7b,section_bge,1,
+financebench_id_00206,1.5b,closed_book,0,says margins fluctuate
+financebench_id_00206,7b,closed_book,0.5,"not relevant, but wrong reason"
+financebench_id_00206,1.5b,page_tfidf,1,
+financebench_id_00206,7b,page_tfidf,1,
+financebench_id_00206,1.5b,page_bge,0,says cannot determine
+financebench_id_00206,7b,page_bge,1,
+financebench_id_00206,1.5b,small2big_tfidf,1,
+financebench_id_00206,7b,small2big_tfidf,1,
+financebench_id_00206,1.5b,small2big_bge,0,no verdict on relevance
+financebench_id_00206,7b,small2big_bge,1,
+financebench_id_00206,1.5b,section_tfidf,1,
+financebench_id_00206,7b,section_tfidf,1,
+financebench_id_00206,1.5b,section_bge,1,
+financebench_id_00206,7b,section_bge,1,
+financebench_id_00678,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_00678,7b,closed_book,0.5,"right verdict (Yes), made-up margins"
+financebench_id_00678,1.5b,page_tfidf,0,says No
+financebench_id_00678,7b,page_tfidf,0,no Yes verdict
+financebench_id_00678,1.5b,page_bge,0,says No
+financebench_id_00678,7b,page_bge,0,talks operating margin decline
+financebench_id_00678,1.5b,small2big_tfidf,0,says No
+financebench_id_00678,7b,small2big_tfidf,0,no Yes verdict
+financebench_id_00678,1.5b,small2big_bge,0,says deteriorating
+financebench_id_00678,7b,small2big_bge,0,says gross margin not key
+financebench_id_00678,1.5b,section_tfidf,0,says No
+financebench_id_00678,7b,section_tfidf,0,says gross margin not useful
+financebench_id_00678,1.5b,section_bge,0,no verdict
+financebench_id_00678,7b,section_bge,0,says operating margin more relevant
+financebench_id_00591,1.5b,closed_book,0.5,"right verdict (Yes), made-up ratios"
+financebench_id_00591,7b,closed_book,0.5,"right verdict (Yes), made-up ratios"
+financebench_id_00591,1.5b,page_tfidf,0,no answer / says it cannot determine
+financebench_id_00591,7b,page_tfidf,0,no answer / says it cannot determine
+financebench_id_00591,1.5b,page_bge,0,no answer / says it cannot determine
+financebench_id_00591,7b,page_bge,0,no answer / says it cannot determine
+financebench_id_00591,1.5b,small2big_tfidf,0,wrong
+financebench_id_00591,7b,small2big_tfidf,0.5,"right verdict (Yes), wrong ratios"
+financebench_id_00591,1.5b,small2big_bge,0,wrong
+financebench_id_00591,7b,small2big_bge,0,no answer / says it cannot determine
+financebench_id_00591,1.5b,section_tfidf,0,wrong
+financebench_id_00591,7b,section_tfidf,0,no answer / says it cannot determine
+financebench_id_00591,1.5b,section_bge,0,says No
+financebench_id_00591,7b,section_bge,0.5,hedged Yes
+financebench_id_01858,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_01858,7b,closed_book,0,says No
+financebench_id_01858,1.5b,page_tfidf,1,
+financebench_id_01858,7b,page_tfidf,1,
+financebench_id_01858,1.5b,page_bge,1,
+financebench_id_01858,7b,page_bge,1,
+financebench_id_01858,1.5b,small2big_tfidf,1,
+financebench_id_01858,7b,small2big_tfidf,1,
+financebench_id_01858,1.5b,small2big_bge,1,
+financebench_id_01858,7b,small2big_bge,1,
+financebench_id_01858,1.5b,section_tfidf,1,
+financebench_id_01858,7b,section_tfidf,1,
+financebench_id_01858,1.5b,section_bge,1,
+financebench_id_01858,7b,section_bge,1,
+financebench_id_01928,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_01928,7b,closed_book,0,wrong
+financebench_id_01928,1.5b,page_tfidf,1,
+financebench_id_01928,7b,page_tfidf,0,"$2,080M vs $2,018M"
+financebench_id_01928,1.5b,page_bge,0,wrong
+financebench_id_01928,7b,page_bge,0,wrong
+financebench_id_01928,1.5b,small2big_tfidf,1,
+financebench_id_01928,7b,small2big_tfidf,1,
+financebench_id_01928,1.5b,small2big_bge,0,wrong
+financebench_id_01928,7b,small2big_bge,1,
+financebench_id_01928,1.5b,section_tfidf,0,wrong
+financebench_id_01928,7b,section_tfidf,1,
+financebench_id_01928,1.5b,section_bge,0,wrong
+financebench_id_01928,7b,section_bge,1,
+financebench_id_01902,1.5b,closed_book,0,no answer / says it cannot determine
+financebench_id_01902,7b,closed_book,0,wrong
+financebench_id_01902,1.5b,page_tfidf,0,says Computing
+financebench_id_01902,7b,page_tfidf,0,says Computing
+financebench_id_01902,1.5b,page_bge,0,says Computing
+financebench_id_01902,7b,page_bge,0,says Computing
+financebench_id_01902,1.5b,small2big_tfidf,0,says Computing
+financebench_id_01902,7b,small2big_tfidf,1,
+financebench_id_01902,1.5b,small2big_bge,0,says Computing
+financebench_id_01902,7b,small2big_bge,1,
+financebench_id_01902,1.5b,section_tfidf,0,says Computing
+financebench_id_01902,7b,section_tfidf,0,says Computing
+financebench_id_01902,1.5b,section_bge,0,says Computing
+financebench_id_01902,7b,section_bge,0,says Computing
+financebench_id_00464,1.5b,closed_book,1,
+financebench_id_00464,7b,closed_book,1,
+financebench_id_00464,1.5b,page_tfidf,1,
+financebench_id_00464,7b,page_tfidf,1,
+financebench_id_00464,1.5b,page_bge,1,
+financebench_id_00464,7b,page_bge,1,
+financebench_id_00464,1.5b,small2big_tfidf,1,
+financebench_id_00464,7b,small2big_tfidf,1,
+financebench_id_00464,1.5b,small2big_bge,1,
+financebench_id_00464,7b,small2big_bge,1,
+financebench_id_00464,1.5b,section_tfidf,1,
+financebench_id_00464,7b,section_tfidf,1,
+financebench_id_00464,1.5b,section_bge,1,
+financebench_id_00464,7b,section_bge,1,
+financebench_id_00407,1.5b,closed_book,0,wrong
+financebench_id_00407,7b,closed_book,0,no answer / says it cannot determine
+financebench_id_00407,1.5b,page_tfidf,0,says money market funds
+financebench_id_00407,7b,page_tfidf,0,says U.S. government securities
+financebench_id_00407,1.5b,page_bge,0,says U.S. government securities
+financebench_id_00407,7b,page_bge,0,says U.S. government securities
+financebench_id_00407,1.5b,small2big_tfidf,1,
+financebench_id_00407,7b,small2big_tfidf,1,
+financebench_id_00407,1.5b,small2big_bge,0,says U.S. government securities
+financebench_id_00407,7b,small2big_bge,0,says U.S. government securities
+financebench_id_00407,1.5b,section_tfidf,0,says U.S. government securities
+financebench_id_00407,7b,section_tfidf,1,
+financebench_id_00407,1.5b,section_bge,0,says U.S. government securities
+financebench_id_00407,7b,section_bge,1,
+financebench_id_03282,1.5b,gold,0.5,"right digits in thousands, not converted to millions"
+financebench_id_03282,7b,gold,1,"5,466.312 million"
+financebench_id_10420,1.5b,gold,0,wrong
+financebench_id_10420,7b,gold,0.5,"computes -0.0153 but reports -1.38, rounds to -0.01"
+financebench_id_04672,1.5b,gold,0,wrong
+financebench_id_04672,7b,gold,1,8.738 billion
+financebench_id_04660,1.5b,gold,0,wrong
+financebench_id_04660,7b,gold,1,"1.74, rounding"
+financebench_id_02608,1.5b,gold,0.5,"2.7% vs 2.8%, rounding"
+financebench_id_02608,7b,gold,1,
+financebench_id_04254,1.5b,gold,0,wrong
+financebench_id_04254,7b,gold,0,wrong
+financebench_id_06655,1.5b,gold,0,"88.14, about 6% off"
+financebench_id_06655,7b,gold,0,"97.44, about 4% off"
+financebench_id_00216,1.5b,gold,0.5,"right verdict (No), wrong quick ratio 1.01"
+financebench_id_00216,7b,gold,0.5,"right verdict (No), uses current ratio not quick ratio"
+financebench_id_00540,1.5b,gold,0,wrong
+financebench_id_00540,7b,gold,0,12.13x vs 9.5x
+financebench_id_00735,1.5b,gold,1,
+financebench_id_00735,7b,gold,1,
+financebench_id_00956,1.5b,gold,1,
+financebench_id_00956,7b,gold,1,
+financebench_id_01319,1.5b,gold,0,says 777
+financebench_id_01319,7b,gold,1,
+financebench_id_00206,1.5b,gold,1,
+financebench_id_00206,7b,gold,1,
+financebench_id_00678,1.5b,gold,1,
+financebench_id_00678,7b,gold,0,says No
+financebench_id_00591,1.5b,gold,0,says No
+financebench_id_00591,7b,gold,0.5,"right verdict (Yes), wrong ratios"
+financebench_id_01858,1.5b,gold,1,
+financebench_id_01858,7b,gold,1,
+financebench_id_01928,1.5b,gold,0,"2,117 vs 2,018"
+financebench_id_01928,7b,gold,1,
+financebench_id_01902,1.5b,gold,0.5,"names Gaming, the driver inside Entertainment"
+financebench_id_01902,7b,gold,1,
+financebench_id_00464,1.5b,gold,1,
+financebench_id_00464,7b,gold,1,
+financebench_id_00407,1.5b,gold,1,
+financebench_id_00407,7b,gold,1,
